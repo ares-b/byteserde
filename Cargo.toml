@@ -1,0 +1,11 @@
+[workspace]
+resolver = "3"
+members = [
+    "byteserde",
+    "byteserde_derive"
+]
+
+[workspace.dependencies]
+
+
+[workspace.dev-dependencies]
